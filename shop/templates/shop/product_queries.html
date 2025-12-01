@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Queries</title>
+</head>
+<body>
+    <h1>Query 1: Price > 50 OR Quantity < 10</h1>
+    <ul>
+        {% for p in products_1 %}
+            <li>{{ p.name }} - Price: {{ p.price }} - Quantity: {{ p.quantity }}</li>
+        {% empty %}
+            <li>No products found</li>
+        {% endfor %}
+    </ul>
+
+    <h1>Query 2: Name contains "phone" AND Price 100–500</h1>
+    <ul>
+        {% for p in products_2 %}
+            <li>{{ p.name }} - Price: {{ p.price }} - Quantity: {{ p.quantity }}</li>
+        {% empty %}
+            <li>No products found</li>
+        {% endfor %}
+    </ul>
+
+    <h1>Query 3: Price NOT less than 200</h1>
+    <ul>
+        {% for p in products_3 %}
+            <li>{{ p.name }} - Price: {{ p.price }} - Quantity: {{ p.quantity }}</li>
+        {% empty %}
+            <li>No products found</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

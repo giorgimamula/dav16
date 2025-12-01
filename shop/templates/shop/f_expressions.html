@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>F Expressions</title>
+</head>
+<body>
+    <h1>Products where price > quantity</h1>
+    <ul>
+        {% for p in products_price_gt_quantity %}
+            <li>{{ p.name }} - Price: {{ p.price }} - Quantity: {{ p.quantity }}</li>
+        {% empty %}
+            <li>No products found</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
